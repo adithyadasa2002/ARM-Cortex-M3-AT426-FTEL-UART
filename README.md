@@ -1,8 +1,6 @@
-\# ARM Cortex-M3 (AT426) and FTEL UART IP Integration
+ARM Cortex-M3 (AT426) and FTEL UART IP Integration
 
-
-
-\## Project Overview
+Project Overview
 
 An ARM Cortex-M3 based SoC implemented on the PYNQ-Z2 FPGA using Arm DesignStart AT426 and FTEL UART IP in Xilinx Vivado.
 
@@ -11,10 +9,7 @@ An ARM Cortex-M3 based SoC implemented on the PYNQ-Z2 FPGA using Arm DesignStart
 The system executes bare-metal C firmware and transmits "Hello World" to a computer through an external FT232 USB-to-UART converter.
 
 
-
-
-
-\## System Architecture
+System Architecture
 
 
 
@@ -40,9 +35,7 @@ flowchart TD
 
 ```
 
-
-
-\## Hardware and Tools
+Hardware and Tools
 
 
 
@@ -61,8 +54,7 @@ flowchart TD
 \- Serial Terminal: Tera Term
 
 
-
-\## Technical Specifications
+Technical Specifications
 
 
 
@@ -89,8 +81,7 @@ flowchart TD
 | Reset Button | BTN0 |
 
 
-
-\## Key Features
+Key Features
 
 
 
@@ -113,8 +104,7 @@ flowchart TD
 \- FPGA implementation and timing analysis
 
 
-
-\## Implementation Results
+Implementation Results
 
 
 
@@ -131,8 +121,7 @@ flowchart TD
 | UART Transmission | Successful |
 
 
-
-\### Hardware Output
+Hardware Output
 
 
 
@@ -143,8 +132,7 @@ Hello World
 UART reception, interrupt-driven communication and DMA are future verification tasks.
 
 
-
-\## Third-Party IP
+Third-Party IP
 
 
 
@@ -164,7 +152,7 @@ Third-party IP source files are not redistributed in this repository. Users must
 
 
 
-\## Author
+Author
 
 
 
