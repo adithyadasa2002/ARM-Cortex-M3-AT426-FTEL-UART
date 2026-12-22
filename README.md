@@ -9,31 +9,31 @@ An ARM Cortex-M3 based SoC implemented on the PYNQ-Z2 FPGA using Arm DesignStart
 The system executes bare-metal C firmware and transmits "Hello World" to a computer through an external FT232 USB-to-UART converter.
 
 
-System Architecture
 
+## System Architecture
 
-
-```mermaid
-
-flowchart TD
-
-&#x20;   A\["ARM Cortex-M3 (AT426)"] -->|AXI3| B\["AXI Protocol Converter"]
-
-&#x20;   B -->|AXI4-Lite| C\["AXI-to-APB Bridge"]
-
-&#x20;   C -->|APB3| D\["FTEL UART IP"]
-
-&#x20;   D -->|UART TX| E\["FT232 USB-UART"]
-
-&#x20;   E --> F\["Tera Term"]
-
-
-
-&#x20;   A --- G\["ITCM - 32 KB"]
-
-&#x20;   A --- H\["DTCM - 32 KB"]
-
+```text
+ARM Cortex-M3 (AT426)
+        |
+       AXI3
+        |
+AXI Protocol Converter
+        |
+    AXI4-Lite
+        |
+  AXI-to-APB Bridge
+        |
+       APB3
+        |
+    FTEL UART IP
+        |
+    FT232 USB-UART
+        |
+      Tera Term
 ```
+
+
+
 
 Hardware and Tools
 
