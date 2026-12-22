@@ -34,6 +34,10 @@ AXI Protocol Converter
 
 
 
+### Vivado Block Design
+
+![Vivado Block Design](images/block_design.webp)
+
 
 Hardware and Tools
 
