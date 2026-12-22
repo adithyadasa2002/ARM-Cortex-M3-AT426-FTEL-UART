@@ -137,6 +137,16 @@ Tera Term Output
 ![UART Output](images/uart_output.png)
 
 
+ILA Hardware Debugging
+
+The reset polarity issue was identified and corrected using the Integrated Logic Analyzer (ILA).
+
+- Peripheral reset: 1
+- Processor LOCKUP: 0
+- UART TX idle: 1
+
+![ILA Debugging](images/ila_debug.png)
+
 
 Hardware Output
 
