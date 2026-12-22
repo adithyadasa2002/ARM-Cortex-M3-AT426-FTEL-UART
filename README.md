@@ -127,6 +127,17 @@ Implementation Results
 | UART Transmission | Successful |
 
 
+
+Hardware Verification
+
+The Cortex-M3 successfully transmits Hello World through the FTEL UART IP at 9600 baud using the PYNQ-Z2 FPGA.
+
+Tera Term Output
+
+![UART Output](images/uart_output.png)
+
+
+
 Hardware Output
 
 
