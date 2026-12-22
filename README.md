@@ -149,6 +149,10 @@ https://github.com/nguyenquanicd/021_UART
 
 Third-party IP source files are not redistributed in this repository. Users must obtain them separately under their applicable license terms.
 
+## Project Documentation
+
+[Download Detailed Project Report (PDF)](docs/AT426_FTEL_UART_Project_Report.pdf)
+
 ## Author
 
 **Adithya Das A**
